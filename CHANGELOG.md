@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/compliance-framework/plugin-aws-secretsmanager/compare/v0.1.5...v0.1.6) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#42](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/42)) ([31a06c7](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/31a06c7fcd77bac6f6e8b7e88d06daba12f40e85))
+
 ## [0.1.5](https://github.com/compliance-framework/plugin-aws-secretsmanager/compare/v0.1.4...v0.1.5) (2026-12-02)
 
 
