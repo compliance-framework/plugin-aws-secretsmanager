@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.1.6](https://github.com/compliance-framework/plugin-aws-secretsmanager/compare/v0.1.5...v0.1.6) (2026-12-24)
+
+
+### Bug Fixes
+
+* **deps:** bump agent to v0.10.0 ([#49](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/49)) ([596cedc](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/596cedc6db71fb770361ed164c768038099ea90b))
+* **deps:** update aws-sdk-go-v2 monorepo ([#42](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/42)) ([31a06c7](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/31a06c7fcd77bac6f6e8b7e88d06daba12f40e85))
+* **deps:** update aws-sdk-go-v2 monorepo ([#45](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/45)) ([1cc2c00](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/1cc2c00185b25e64a26fd3c03049f8300a944fe7))
+* **deps:** update aws-sdk-go-v2 monorepo ([#47](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/47)) ([ffa5d2a](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/ffa5d2a51cdad5998d210ded1e448a878de7ce1f))
+* **deps:** update aws-sdk-go-v2 monorepo ([#48](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/48)) ([825521b](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/825521bcf4841aad7d42eecd424e46f6b1b9463e))
+* **deps:** update aws-sdk-go-v2 monorepo ([#50](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/50)) ([e4f86f9](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/e4f86f99c597070f24c7253df3fd61ae0ac933ed))
+* **deps:** update aws-sdk-go-v2 monorepo ([#51](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/51)) ([e23c3dc](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/e23c3dcb418feab08add531306138def5a5758de))
+* **deps:** update security fixes (gomod) [security] ([#46](https://github.com/compliance-framework/plugin-aws-secretsmanager/issues/46)) ([b893d86](https://github.com/compliance-framework/plugin-aws-secretsmanager/commit/b893d86da924bd03c7326280c1d3b0d0d70c4fb2))
+
 ## [0.1.5](https://github.com/compliance-framework/plugin-aws-secretsmanager/compare/v0.1.4...v0.1.5) (2026-12-02)
 
 
